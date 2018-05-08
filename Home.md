@@ -1,0 +1,13 @@
+
+Response to Group 3 
+Jennifer Chen 
+Group 1 
+
+
+    The topic of content distribution has always seemed to be controversial. There was the side of the people, and the production side. To the people, when these “poorer images” of the media came out, it became something that was much more obtainable, at a much more reasonable price.     
+    During the presentation, group 3 touched upon the benefits of the distribution of media in present day. The ability to share, download and enjoy these forms of media online, has greatly affected how media is viewed, enjoyed, and used. This brought media to the masses and shared ideas, views, and more experimental projects with the world.     
+    It was touched upon that certain countries had monopolies over their film and media worlds. As a result many of the more innovative, unconventional, original films slowly ceased to be created or seen by the masses. This can have many negative effects other than just less films created. All aspects of media, from the way it is created to the content it displays, greatly affect our way of thinking. By only having blockbusters of the same pattern just because it works and brings in the crowds, it slowly restricts creative thinking. 		
+    With nothing new in creation, people might cease to think uniquely or find different ways to view things. This also is dangerous in the sense that it restricts content. There will be no controversial thoughts and as a result it would lead to a population that is trained to think in only one way. 
+    This is the benefit of the “poorer images” distribution. Yes the images are not as clear, and the sound not as crisp, and it is not watched on the intended screen. However, this way new ideas can be shared around the world, and projects and progress can be speeded up with views and ideas from all over the world. It makes all sorts of media available not only to the people who can afford them but to everyone so that knowledge is not restrained. 
+The benefits of this form of distribution allows people now not only to view media but to take part in dissecting it to learn and create new things with them as well. It can be viewed over and over again and with different people. It can be edited to convey different messages and used to prove a different point. This also gives the freedom of the creation of new forms of media and advancement in society as well. It encourages indie films and new ways of displaying ideas. 
+    Although these forms of distribution does have multiple downsides, there is no argument in the fact that they have brought media to the masses and have benefited society and its growth. It has allowed freedom in media. 
